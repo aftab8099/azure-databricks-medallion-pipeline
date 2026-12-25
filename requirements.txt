@@ -1,0 +1,5 @@
+# Local simulation uses only the Python standard library.
+# pytest is needed only to run the test suite.
+# PySpark + Delta Lake run on Azure Databricks (preinstalled on the runtime),
+# so they are intentionally not pinned here.
+pytest>=8.0
